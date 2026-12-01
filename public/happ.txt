@@ -3,3 +3,5 @@
 #support-url: https://t.me/novavpn_news0
 #announce: Добро пожаловать в NOVAVPN!❤️Приятного Пользования! Наш телеграмм: novavpn_news0
 hysteria2://V2rayyngvpn@45.141.148.212:24081?security=tls&fm=%7B%22udp%22%3A%5B%7B%22settings%22%3A%7B%22password%22%3A%22V2RayyNGvpn%22%7D%2C%22type%22%3A%22salamander%22%7D%5D%7D&sni=play.google.com&pinSHA256=75ea66893ffc308e285d4ab765750a26d0cc91c8493fbf67eac1467d8f3e8717#%F0%9F%87%B9%F0%9F%87%B7%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F 
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=f309e0t.fi24.h1clayd.shop&fp=safari&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&sid=6fddab1e1e358290&type=tcp&headerType=none#%D0%A1%D0%A8%D0%90%20%F0%9F%87%BA%F0%9F%87%B8 
+vless://ac073542-8abe-4126-b391-e355055d6c8a@95.57.50.159:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=kz3.sky-vault.top&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a&type=tcp&headerType=none#%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%20%F0%9F%87%B0%F0%9F%87%BF 
